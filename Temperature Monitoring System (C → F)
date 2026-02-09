@@ -1,0 +1,6 @@
+class Temp {
+    public static void main(String[] args) {
+        int c=25;
+        System.out.print((c*9/5)+32);
+    }
+}
